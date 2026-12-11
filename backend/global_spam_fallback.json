@@ -1,0 +1,123 @@
+[
+  {
+    "id": "local_1774643204747",
+    "url": "https://secure-bank-login-update.xyz",
+    "domain": "secure-bank-login-update.xyz",
+    "reason": "test report",
+    "reporter_email": "user@example.com",
+    "successful_catches": 3,
+    "trust_score": 0.75,
+    "reported_at": "2026-03-27T20:26:44.747828+00:00",
+    "reported_at_epoch": 1774643204
+  },
+  {
+    "id": "local_1774643977572",
+    "url": "https://www.google.com/",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T20:39:37.572998+00:00",
+    "reported_at_epoch": 1774643977
+  },
+  {
+    "id": "local_1774645221921",
+    "url": "https://www.google.com/",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T21:00:21.921507+00:00",
+    "reported_at_epoch": 1774645221
+  },
+  {
+    "id": "local_1774645726607",
+    "url": "https://www.google.com/search?q=whatsapp+web&oq=what&gs_lcrp=EgZjaHJvbWUqDQgCEAAYgwEYsQMYgAQyEAgAEAAYgwEY4wIYsQMYgAQyEwgBEC4YgwEYxwEYsQMY0QMYgAQyDQgCEAAYgwEYsQMYgAQyDQgDEAAYgwEYsQMYgAQyDQgEEAAYgwEYsQMYgAQyEggFEAAYChiDARixAxiABBiKBTIGCAYQRRg8MgYIBxBFGDzSAQgzMDQ2ajBqN6gCCLACAfEF35fT3atqC0g&sourceid=chrome&ie=UTF-8",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T21:08:46.607073+00:00",
+    "reported_at_epoch": 1774645726
+  },
+  {
+    "id": "local_1774646813930",
+    "url": "http://financialxyz1234.com/",
+    "domain": "financialxyz1234.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T21:26:53.930340+00:00",
+    "reported_at_epoch": 1774646813
+  },
+  {
+    "id": "local_1774646993544",
+    "url": "http://fini999.com/",
+    "domain": "fini999.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T21:29:53.544730+00:00",
+    "reported_at_epoch": 1774646993
+  },
+  {
+    "id": "local_1774655796813",
+    "url": "http://financialxyz1234.com/",
+    "domain": "financialxyz1234.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-27T23:56:36.813021+00:00",
+    "reported_at_epoch": 1774655796
+  },
+  {
+    "id": "local_1774661583438",
+    "url": "https://financialxyz1234.com",
+    "domain": "financialxyz1234.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-28T01:33:03.438330+00:00",
+    "reported_at_epoch": 1774661583
+  },
+  {
+    "id": "local_1774672756591",
+    "url": "https://www.google.com/search?q=google&oq=google&gs_lcrp=EgZjaHJvbWUqBwgAEAAYjwIyBwgAEAAYjwIyBggBEEUYPDITCAIQLhiDARjHARixAxjRAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDINCAUQABiDARixAxiABDIGCAYQRRg8MgYIBxBFGDzSAQoxMTg1MjBqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-28T04:39:16.591680+00:00",
+    "reported_at_epoch": 1774672756
+  },
+  {
+    "id": "local_1774673553339",
+    "url": "https://www.google.com/search?q=google&oq=google&gs_lcrp=EgZjaHJvbWUqBwgAEAAYjwIyBwgAEAAYjwIyBggBEEUYPDITCAIQLhiDARjHARixAxjRAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDINCAUQABiDARixAxiABDIGCAYQRRg8MgYIBxBFGDzSAQoxMTg1MjBqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-28T04:52:33.339090+00:00",
+    "reported_at_epoch": 1774673553
+  },
+  {
+    "id": "local_1774675525087",
+    "url": "https://www.google.com/search?q=google&oq=google&gs_lcrp=EgZjaHJvbWUqBwgAEAAYjwIyBwgAEAAYjwIyBggBEEUYPDITCAIQLhiDARjHARixAxjRAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDINCAUQABiDARixAxiABDIGCAYQRRg8MgYIBxBFGDzSAQoxMTg1MjBqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8",
+    "domain": "www.google.com",
+    "reason": "User clicked REPORT AS FRAUD",
+    "reporter_email": "",
+    "successful_catches": 0,
+    "trust_score": 0.0,
+    "reported_at": "2026-03-28T05:25:25.087492+00:00",
+    "reported_at_epoch": 1774675525
+  }
+]

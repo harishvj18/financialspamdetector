@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Spam Detector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Financial Spam Detector</h1>
+      <p class="subtitle">
+        Analyze the <strong>target site URL</strong> (paste a suspicious link here). On Google results, we auto-detect a
+        domain you searched for.
+      </p>
+
+      <section class="input-box">
+        <label for="targetUrl">Target URL</label>
+        <input id="targetUrl" type="text" placeholder="https://example.com" />
+      </section>
+
+      <section class="input-box">
+        <label for="senderEmail">Sender Email (Optional)</label>
+        <input id="senderEmail" type="email" placeholder="support@example.com" />
+      </section>
+
+      <section class="meter-section glow">
+        <div class="risk-gauge-wrap">
+          <div class="risk-gauge" id="riskGauge">
+            <span id="probabilityLabel">0%</span>
+          </div>
+        </div>
+        <p class="meter-caption">Risk Meter</p>
+      </section>
+
+      <section class="insights-box">
+        <h2>Financial Insights</h2>
+        <p>Reports for this domain: <strong id="historyCount">0</strong></p>
+        <p>All community reports (global): <strong id="globalCount">0</strong></p>
+        <p>Detected Patterns:</p>
+        <ul id="patternList" class="pattern-list">
+          <li>None</li>
+        </ul>
+      </section>
+
+      <section class="summary-box">
+        <h2>Why is this risky?</h2>
+        <p id="riskSummary">No AI summary available yet.</p>
+      </section>
+
+      <button id="analyzeBtn" class="analyze-btn">Analyze URL + Email</button>
+      <button id="reportBtn" class="report-btn">REPORT AS FRAUD</button>
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

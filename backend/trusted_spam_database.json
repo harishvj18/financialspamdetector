@@ -1,0 +1,22 @@
+[
+  {
+    "domain": "phishy-payments-example.com",
+    "historical_count": 34,
+    "reason": "Known Phishing Domain"
+  },
+  {
+    "domain": "secure-wallet-reset.net",
+    "historical_count": 19,
+    "reason": "Credential Harvesting Campaign"
+  },
+  {
+    "domain": "instant-investment-return.org",
+    "historical_count": 27,
+    "reason": "Fake High-Return Investment Scheme"
+  },
+  {
+    "domain": "fin-alerts-update.io",
+    "historical_count": 11,
+    "reason": "Impersonation of Financial Institution"
+  }
+]

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+torch
+pydantic
+firebase-admin
+google-generativeai
+email-validator

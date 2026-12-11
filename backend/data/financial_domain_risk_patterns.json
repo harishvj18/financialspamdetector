@@ -1,0 +1,42 @@
+{
+  "financial_bait_keywords": [
+    "bank",
+    "finance",
+    "financial",
+    "fund",
+    "funds",
+    "invest",
+    "investment",
+    "crypto",
+    "bitcoin",
+    "wallet",
+    "secure",
+    "security",
+    "login",
+    "signin",
+    "verify",
+    "verification",
+    "update",
+    "paypal",
+    "refund",
+    "reward",
+    "bonus",
+    "loan",
+    "credit",
+    "debit",
+    "kyc",
+    "irs",
+    "tax",
+    "treasury"
+  ],
+  "suspicious_tlds": [".xyz", ".top", ".tk", ".ml", ".ga", ".cf", ".gq", ".cc", ".icu", ".cyou"],
+  "typosquat_fragments": [
+    "secure-bank",
+    "bank-login",
+    "login-update",
+    "account-verify",
+    "wallet-connect",
+    "crypto-giveaway"
+  ],
+  "notes": "Heuristic patterns for URL-only phishing risk. Combine with community DB + AI."
+}
